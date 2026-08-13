@@ -19,12 +19,7 @@ theorem Erdos357.erdos_357.parts.ii.bigO_version_solved :
 The proof is direct: it establishes `⌊√n⌋ ≤ f(n)` by an explicit construction and
 then deduces `√n = O(f(n))`. It does not assume the registered Weisenberg lower bound.
 
-**Try the standalone proof in Lean4Web:** after publishing this directory to GitHub,
-replace `OWNER/REPOSITORY` in the following URL:
-
-```text
-https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2FOWNER%2FREPOSITORY%2Frefs%2Fheads%2Fmain%2Flean4web%2FErdos357BigOLowerBoundLean4Web.lean
-```
+**Try it in Lean4Web:** [open the standalone proof](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2FKitaKen1%2Ferdos-357-sqrt-lower-bound%2Frefs%2Fheads%2Fmain%2Flean4web%2FErdos357BigOLowerBoundLean4Web.lean)
 
 ## Exact Formal Conjectures target
 
